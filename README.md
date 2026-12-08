@@ -3,7 +3,7 @@ Used Car Price Prediction — Toyota Corolla Dataset
 Overview
 
 This project builds a machine learning model to predict the resale price of used Toyota Corolla cars based on their specifications such as age, mileage, fuel type, and more.
-The model learns from real historical car data to estimate fair market prices, helping buyers and sellers make informed decisions.
+The model learns from real historical car data to estimate fair market prices, helping buyers and sellers make informed decisions .
 
 ---
 Dataset
